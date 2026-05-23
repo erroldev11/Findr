@@ -1,0 +1,75 @@
+name: findr
+description: "Findr - A car finder application."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.1.0
+  firebase_core: ^4.7.0
+  firebase_auth: ^6.4.0
+  cloud_firestore: ^6.3.0
+  connectivity_plus: ^7.1.1
+  flutter_map: ^6.1.0
+  latlong2: ^0.9.0
+  provider: ^6.1.0
+  shared_preferences: ^2.2.0
+
+dev_dependencies: 
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/logofindr.png
+    - assets/images/onboarding1.png
+    - assets/images/onboarding2.png
+    - assets/images/onboarding3.png
+    - assets/images/facebook.png
+    - assets/images/google.png
+    - assets/images/createpasswordicon.png
+    - assets/images/findrr.png
+    - assets/images/bmwmeight.png
+    - assets/images/fordmustang.png
+    - assets/images/hyundaistarex.png
+    - assets/images/nissanurvan.png
+    - assets/images/toyota.png
+    - assets/images/hondacity.png
+    - assets/images/mitsubishi_suv.png
+    - assets/images/toyota_suv.png
+    - assets/images/toyotaravfour.png
+    - assets/images/nissantrailx.png
+    - assets/images/mazdacx.png
+    - assets/images/fordeverest.png
+    - assets/images/kai_forte.png
+    - assets/images/nissan_almera.png
+    - assets/images/mazda_three.png
+    - assets/images/hyundai_accent.png
+    - assets/images/lamborghini_huracán.png
+    - assets/images/nissan_gt-r.png
+    - assets/images/mazda_mx-five_miata.png
+    - assets/images/ferrari_feight.png
+    - assets/images/ram_onefive.png
+    - assets/images/mitsubishi_strada.png
+    - assets/images/ford_ranger.png
+    - assets/images/nissan_navarav.png
+    - assets/images/chevrolet_colorado.png
+    - assets/images/toyota_hilux.png
+    - assets/images/maxus_gten_van.png
+    - assets/images/toyota_hiace_van.png
+    - assets/images/suzuki_ertiga_van.png
+    - assets/images/kai_carnival_van.png
+    - assets/images/porsche_luxury.png
+    - assets/images/jaguar_luxury.png
+    - assets/images/lexus_luxury.png
+    - assets/images/bently_luxury.png
+    - assets/images/royce_luxury.png
+    - assets/images/audi_luxury.png
